@@ -1,0 +1,7 @@
+users.json
+
+__pycache__/
+*.pyc
+
+.idea
+.venv
